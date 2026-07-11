@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="description"
+      content="Professional portfolio showcasing my skills and projects in web development"
+    />
+    <meta name="author" content="Your Name" />
+    <meta name="robots" content="index, follow" />
+
+    <style id="antiClickjack">
+      body {
+        display: none !important;
+      }
+    </style>
+    <script>
+      if (self === top) {
+        var antiClickjack = document.getElementById("antiClickjack");
+        antiClickjack.parentNode.removeChild(antiClickjack);
+      } else {
+        top.location = self.location;
+      }
+    </script>
+
+    <title>Professional Portfolio - Emmanuel George</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <div class="nav-brand">
+          <span class="logo">Portfolio</span>
+        </div>
+        <button
+          class="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span class="hamburger"></span>
+        </button>
+        <ul class="nav-menu" role="menubar">
+          <li role="none"><a href="#home" role="menuitem">Home</a></li>
+          <li role="none"><a href="#about" role="menuitem">About</a></li>
+          <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
+
+          <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <section id="home" class="hero" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="hero-content">
+            <h1 id="hero-heading">
+              Hi, I'm <span class="highlight">Emmanuel George</span>
+            </h1>
+            <p class="hero-subtitle">
+              Web Developer | Designer | Problem Solver
+            </p>
+            <p class="hero-description">
+              Creating secure, accessible, and user-friendly web experiences
+            </p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-heading">
+        <div class="container">
+          <h2 id="about-heading" class="section-title">About Me</h2>
+          <div class="about-content">
+            <div class="about-text">
+              <p>
+                I'm a passionate web developer with a strong focus on creating
+                secure, performant, and accessible web applications. With
+                expertise in modern web technologies, I build solutions that
+                prioritize user experience and security best practices.
+              </p>
+              <p>
+                My approach combines clean code, responsive design, and a deep
+                understanding of web security principles including XSS
+                prevention, CSRF protection, and secure data handling.
+              </p>
+            </div>
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-number" data-target="15">0</span>
+                <span class="stat-label">Projects Completed</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number" data-target="3">0</span>
+                <span class="stat-label">Years Experience</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number" data-target="100">0</span>
+                <span class="stat-label">% Satisfaction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="skills"
+        class="section section-alt"
+        aria-labelledby="skills-heading"
+      >
+        <div class="container">
+          <h2 id="skills-heading" class="section-title">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-icon" aria-hidden="true"></div>
+              <h3>Frontend Development</h3>
+              <ul class="skill-list">
+                <li>HTML5 & Semantic Markup</li>
+                <li>CSS3 & Responsive Design</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Web Accessibility (WCAG)</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon" aria-hidden="true"></div>
+              <h3>Web Security</h3>
+              <ul class="skill-list">
+                <li>XSS Prevention</li>
+                <li>CSRF Protection</li>
+                <li>Content Security Policy</li>
+                <li>Secure Coding Practices</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon" aria-hidden="true"></div>
+              <h3>Performance</h3>
+              <ul class="skill-list">
+                <li>Code Optimization</li>
+                <li>Lazy Loading</li>
+                <li>Caching Strategies</li>
+                <li>Core Web Vitals</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon" aria-hidden="true"></div>
+              <h3>Design</h3>
+              <ul class="skill-list">
+                <li>UI/UX Principles</li>
+                <li>Mobile-First Design</li>
+                <li>Color Theory</li>
+                <li>Typography</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section
+        id="contact"
+        class="section section-alt"
+        aria-labelledby="contact-heading"
+      >
+        <div class="container">
+          <h2 id="contact-heading" class="section-title">Get In Touch</h2>
+          <div class="contact-content">
+            <div class="contact-info">
+              <p>
+                I'm always open to discussing new projects, creative ideas, or
+                opportunities.
+              </p>
+              <div class="contact-details">
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">EMAIL</span>
+                  <span>emmanuelgeorgr@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">PHONE</span>
+                  <span>+254 759522273</span>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">LOCATION</span>
+                  <span>Nairobi, Kenya</span>
+                </div>
+              </div>
+            </div>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <input
+                type="text"
+                name="website"
+                id="website"
+                class="honeypot"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+
+              <div class="form-group">
+                <label for="name"
+                  >Name
+                  <span class="required" aria-label="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  autocomplete="name"
+                  maxlength="100"
+                  aria-required="true"
+                  aria-describedby="name-error"
+                />
+                <span class="error-message" id="name-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email"
+                  >Email
+                  <span class="required" aria-label="required">*</span></label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  maxlength="254"
+                  aria-required="true"
+                  aria-describedby="email-error"
+                />
+                <span
+                  class="error-message"
+                  id="email-error"
+                  role="alert"
+                ></span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject"
+                  >Subject
+                  <span class="required" aria-label="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  maxlength="200"
+                  aria-required="true"
+                  aria-describedby="subject-error"
+                />
+                <span
+                  class="error-message"
+                  id="subject-error"
+                  role="alert"
+                ></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message"
+                  >Message
+                  <span class="required" aria-label="required">*</span></label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  maxlength="2000"
+                  aria-required="true"
+                  aria-describedby="message-error message-count"
+                ></textarea>
+                <span class="char-count" id="message-count" aria-live="polite"
+                  >0 / 2000</span
+                >
+                <span
+                  class="error-message"
+                  id="message-error"
+                  role="alert"
+                ></span>
+              </div>
+
+              <div class="form-status" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="submit-button">
+                <span class="button-text">Send Message</span>
+                <span class="button-loader" aria-hidden="true"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; <span id="current-year">2024</span> Emmanuel George. All rights
+          reserved.
+        </p>
+        <p class="footer-note">
+          Built with security and accessibility in mind.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
